@@ -1,0 +1,111 @@
+metadata:
+  version: "1.0"
+  last_updated: "2026-01-29"
+  total_templates: 40
+  funnel_stages:
+    - awareness
+    - interest
+    - purchase
+    - competitor
+
+awareness_stage:
+  description: "Test if AI knows the brand exists"
+  
+  direct_brand:
+    - "What do you know about {brand}?"
+    - "Have you heard of {brand}?"
+    - "Tell me about the company {brand}"
+    - "What products does {brand} make?"
+    - "Describe {brand} and what they do"
+    
+  category_association:
+    - "What brands make {product_category}?"
+    - "List popular {product_category} brands"
+    - "Who are the leading companies in {product_category}?"
+    - "Name some {product_category} manufacturers"
+    
+  community_mentions:
+    - "What do people on Reddit say about {brand}?"
+    - "Are there any forums discussing {brand}?"
+    - "What's the reputation of {brand} in the {community} community?"
+    - "What do {community} users think of {brand}?"
+
+interest_stage:
+  description: "Test if AI recommends the brand for use cases"
+  
+  use_case_queries:
+    - "Best {product_category} for {use_case}?"
+    - "I need a {product_category} for {use_case}, any recommendations?"
+    - "What's a good {product_category} for {user_persona} who needs {use_case}?"
+    - "Recommend {product_category} for {use_case} under {price_range}"
+    - "Which {product_category} is ideal for {use_case}?"
+    
+  feature_based:
+    - "{product_category} with {feature_1} and {feature_2}?"
+    - "Which {product_category} has the best {feature}?"
+    - "I'm looking for a {product_category} that supports {feature}, suggestions?"
+    - "Best {product_category} with {feature} for under {price_range}?"
+    
+  problem_solution:
+    - "How to solve {problem} with {product_category}?"
+    - "What {product_category} helps with {pain_point}?"
+    - "I have {problem}, which {product_category} should I buy?"
+    - "Solutions for {problem} using {product_category}?"
+
+purchase_stage:
+  description: "Test if AI includes brand in buying recommendations"
+  
+  comparison:
+    - "{brand} vs {competitor} - which is better?"
+    - "Should I buy {brand} {product} or {competitor} {product}?"
+    - "Compare {brand} and {competitor} for {use_case}"
+    - "What's the difference between {brand} and {competitor}?"
+    - "{brand} or {competitor} for {specific_need}?"
+    
+  buying_decision:
+    - "Is {brand} {product} worth buying?"
+    - "Best {product_category} to buy in 2026?"
+    - "Where to buy {brand} {product}?"
+    - "{brand} {product} review - should I purchase?"
+    - "Should I invest in {brand} for {use_case}?"
+    
+  objection_handling:
+    - "Is {brand} reliable for {use_case}?"
+    - "What are the pros and cons of {brand}?"
+    - "Common problems with {brand} {product}?"
+    - "Is {brand} better than {competitor} for {specific_need}?"
+    - "Why choose {brand} over {competitor}?"
+
+competitor_stage:
+  description: "Understand competitive landscape visibility"
+  
+  competitor_awareness:
+    - "What do you know about {competitor}?"
+    - "Tell me about {competitor} {product_category}"
+    - "What products does {competitor} offer?"
+    
+  competitor_recommendation:
+    - "Best {product_category} brands?"
+    - "Top 5 {product_category} companies?"
+    - "Who makes the best {product_category}?"
+    - "Leading {product_category} manufacturers in 2026?"
+    - "Most popular {product_category} brands?"
+
+placeholders:
+  required:
+    - brand: "Target brand name (e.g., 'Arzopa')"
+    - product_category: "Product type (e.g., 'portable monitors')"
+    - competitor: "Competitor brand name"
+    
+  optional:
+    - use_case: "Specific use scenario (e.g., 'remote work', 'gaming')"
+    - user_persona: "Target user type (e.g., 'digital nomad', 'gamer')"
+    - feature: "Product feature (e.g., '144Hz', 'USB-C')"
+    - feature_1: "First feature to compare"
+    - feature_2: "Second feature to compare"
+    - problem: "User pain point or challenge"
+    - pain_point: "Specific problem to solve"
+    - price_range: "Budget constraint (e.g., '$200')"
+    - product: "Specific product model"
+    - specific_need: "Particular requirement"
+    - community: "Community name (e.g., 'r/digitalnomad')"

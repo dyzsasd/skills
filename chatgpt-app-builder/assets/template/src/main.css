@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+
+:root {
+  --color-background: #ffffff;
+  --color-text: #1f2937;
+  --color-text-secondary: #6b7280;
+}
+
+.dark {
+  --color-background: #111827;
+  --color-text: #f9fafb;
+  --color-text-secondary: #9ca3af;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+#widget-root {
+  min-height: 100vh;
+}
